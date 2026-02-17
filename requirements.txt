@@ -1,0 +1,16 @@
+streamlit
+google-generativeai
+python-dotenv
+fastapi
+uvicorn
+langserve
+langchain-google-genai
+langchain_community
+langchain_classic
+langchain
+langchain-text-splitters
+faiss-cpu
+arxiv
+wikipedia
+langchainhub
+
